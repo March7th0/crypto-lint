@@ -101,7 +101,15 @@ npm run bench
 | `const apiKey = 'sk-live-...'` 被 `hardcoded-secret` 报两次 | 赋值模式与「字符串含真实密钥前缀」两条路径各报一次 | 记录已报告的字符串 token，前缀路径跳过 |
 | `const token = Math.random().toString(36)` 被 `random-for-secret` 与 `math-random-token` 各报一次 | `math-random-token` 的去重条件从 `toString` 一侧取赋值变量名，中间夹着 `Math.random()` 的括号，取不到名字，去重失效 | 改为从 `Math.random()` 那一侧取变量名 |
 
-修复后主指标 FP 从 7 降到 4，精确率 84.4% → 90.5%，F2 0.9645 → 0.9794，其余指标不变。修复前的数字可用 `git checkout ef299c8` 复现。
+修复后主指标 FP 从 7 降到 4，精确率 84.4% → 90.5%，F2 0.9645 → 0.9794，其余指标不变。
+
+要复现修复前的数字：`benchmark/` 是 v0.2.0 才加进来的，v0.1.0（`ef299c8`）里没有，所以不能直接 `git checkout ef299c8` 跑评测。正确做法是把 v0.1.0 的规则覆盖回来再重跑：
+
+````bash
+git show ef299c8:src/rules.js > src/rules.js
+node benchmark/evaluate.js   # 应得到 FP=7、精确率 84.4%、F2 0.9645
+git checkout src/rules.js   # 恢复 v0.2.0
+````
 
 ### 未修的误报（4 处）
 
