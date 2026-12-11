@@ -56,6 +56,11 @@ export function randomSecret() {
   return secret;
 }
 
+export function randomId() {
+  const id = Math.random().toString(36);
+  return id;
+}
+
 export function weakPbkdf2(password) {
   return crypto.pbkdf2Sync(password, 'static-salt-value', 1000, 32, 'sha256').toString('hex');
 }

@@ -1,0 +1,2184 @@
+{
+  "total": 75,
+  "groups": {
+    "positive": 32,
+    "negative": 25,
+    "blind": 12,
+    "undecidable": 3,
+    "disputed": 3
+  },
+  "main": {
+    "cases": 57,
+    "tp": 38,
+    "tpStrict": 38,
+    "tpLoose": 0,
+    "fp": 4,
+    "fn": 0,
+    "precision": 0.9047619047619048,
+    "recall": 1,
+    "f1": 0.9500000000000001,
+    "f2": 0.9793814432989691,
+    "localization": 1
+  },
+  "mainCaseLevel": {
+    "shouldReport": 32,
+    "detected": 32,
+    "detectionRate": 1,
+    "shouldBeClean": 25,
+    "clean": 21,
+    "cleanRate": 0.84
+  },
+  "ideal": {
+    "cases": 69,
+    "tp": 39,
+    "tpStrict": 39,
+    "tpLoose": 0,
+    "fp": 4,
+    "fn": 12,
+    "precision": 0.9069767441860465,
+    "recall": 0.7647058823529411,
+    "f1": 0.8297872340425532,
+    "f2": 0.7894736842105263,
+    "localization": 1
+  },
+  "idealCaseLevel": {
+    "shouldReport": 44,
+    "detected": 33,
+    "detectionRate": 0.75,
+    "shouldBeClean": 25,
+    "clean": 21,
+    "cleanRate": 0.84
+  },
+  "blind": {
+    "cases": 12,
+    "tp": 1,
+    "tpStrict": 1,
+    "tpLoose": 0,
+    "fp": 0,
+    "fn": 12,
+    "precision": 1,
+    "recall": 0.07692307692307693,
+    "f1": 0.14285714285714288,
+    "f2": 0.09433962264150944,
+    "localization": 1
+  },
+  "blindCaseLevel": {
+    "shouldReport": 12,
+    "detected": 1,
+    "detectionRate": 0.08333333333333333,
+    "shouldBeClean": 0,
+    "clean": 0,
+    "cleanRate": null
+  },
+  "perRuleMain": {
+    "weak-hash": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "password-hash-kdf": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "ecb-mode": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "static-iv": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "no-authentication": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "random-for-secret": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.75,
+      "recall": 1,
+      "f2": 0.9375
+    },
+    "math-random-token": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "hardcoded-secret": {
+      "tp": 3,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.6,
+      "recall": 1,
+      "f2": 0.8823529411764706
+    },
+    "weak-pbkdf2": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "hardcoded-salt": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "jwt-none-alg": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "jwt-alg-confusion": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "legacy-cipher": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "plaintext-credential-compare": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.5,
+      "recall": 1,
+      "f2": 0.8333333333333334
+    },
+    "missing-iv-decipher": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "tls-skip-verify": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    }
+  },
+  "perRuleAll": {
+    "weak-hash": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1,
+      "recall": 0.7777777777777778,
+      "f2": 0.813953488372093
+    },
+    "password-hash-kdf": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1,
+      "recall": 0.6666666666666666,
+      "f2": 0.7142857142857142
+    },
+    "ecb-mode": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "static-iv": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1,
+      "recall": 0.6,
+      "f2": 0.6521739130434783
+    },
+    "no-authentication": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "random-for-secret": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.75,
+      "recall": 1,
+      "f2": 0.9375
+    },
+    "math-random-token": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "hardcoded-secret": {
+      "tp": 4,
+      "fp": 2,
+      "fn": 3,
+      "precision": 0.6666666666666666,
+      "recall": 0.5714285714285714,
+      "f2": 0.588235294117647
+    },
+    "weak-pbkdf2": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1,
+      "recall": 0.6666666666666666,
+      "f2": 0.7142857142857142
+    },
+    "hardcoded-salt": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1,
+      "recall": 0.5,
+      "f2": 0.5555555555555556
+    },
+    "jwt-none-alg": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1,
+      "recall": 0.6666666666666666,
+      "f2": 0.7142857142857142
+    },
+    "jwt-alg-confusion": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "legacy-cipher": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "plaintext-credential-compare": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.5,
+      "recall": 1,
+      "f2": 0.8333333333333334
+    },
+    "missing-iv-decipher": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f2": 1
+    },
+    "tls-skip-verify": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1,
+      "recall": 0.6666666666666666,
+      "f2": 0.7142857142857142
+    }
+  },
+  "cases": [
+    {
+      "id": "P01",
+      "group": "positive",
+      "why": "MD5 摘要，安全用途下已不可用",
+      "code": "const h = crypto.createHash('md5').update(buf).digest('hex');",
+      "expected": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "weak-hash",
+          "line": 1,
+          "col": 18
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P02",
+      "group": "positive",
+      "why": "SHA-1 摘要，存在碰撞风险",
+      "code": "const h = crypto.createHash('sha1').update(buf).digest('hex');",
+      "expected": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "weak-hash",
+          "line": 1,
+          "col": 18
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P03",
+      "group": "positive",
+      "why": "HMAC-MD5，底层摘要过弱",
+      "code": "const mac = crypto.createHmac('md5', key).update(msg).digest('hex');",
+      "expected": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "weak-hash",
+          "line": 1,
+          "col": 20
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P04",
+      "group": "positive",
+      "why": "crypto-js 的 MD5 成员调用",
+      "code": "const h = CryptoJS.MD5(data).toString();",
+      "expected": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "weak-hash",
+          "line": 1,
+          "col": 20
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P05",
+      "group": "positive",
+      "why": "口令用快速哈希，变量名已表明是口令",
+      "code": "const passwordHash = crypto.createHash('sha256').update(password).digest('hex');",
+      "expected": [
+        {
+          "rule": "password-hash-kdf",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "password-hash-kdf",
+          "line": 1,
+          "col": 29
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "password-hash-kdf",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P06",
+      "group": "positive",
+      "why": "口令用快速哈希，函数名已表明是口令",
+      "code": "function hashPassword(pw) {\n  return crypto.createHash('sha256').update(pw).digest('hex');\n}",
+      "expected": [
+        {
+          "rule": "password-hash-kdf",
+          "line": 2
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "password-hash-kdf",
+          "line": 2,
+          "col": 17
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "password-hash-kdf",
+          "line": 2
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P07",
+      "group": "positive",
+      "why": "ECB 模式，同时缺少完整性保护",
+      "code": "const c = crypto.createCipheriv('aes-128-ecb', key, null);",
+      "expected": [
+        {
+          "rule": "ecb-mode",
+          "line": 1
+        },
+        {
+          "rule": "no-authentication",
+          "line": 1
+        }
+      ],
+      "expectedCount": 2,
+      "actual": [
+        {
+          "rule": "ecb-mode",
+          "line": 1,
+          "col": 18
+        },
+        {
+          "rule": "no-authentication",
+          "line": 1,
+          "col": 18
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "ecb-mode",
+          "line": 1
+        },
+        {
+          "rule": "no-authentication",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P08",
+      "group": "positive",
+      "why": "已弃用的 createCipher + ECB",
+      "code": "const c = crypto.createCipher('aes-256-ecb', key);",
+      "expected": [
+        {
+          "rule": "ecb-mode",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "ecb-mode",
+          "line": 1,
+          "col": 18
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "ecb-mode",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P09",
+      "group": "positive",
+      "why": "IV 为字面量常量",
+      "code": "const c = crypto.createCipheriv('aes-256-gcm', key, '0123456789abcdef');",
+      "expected": [
+        {
+          "rule": "static-iv",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "static-iv",
+          "line": 1,
+          "col": 18
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "static-iv",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P10",
+      "group": "positive",
+      "why": "IV 来自同文件常量绑定",
+      "code": "const FIXED_IV = '0123456789abcdef';\nconst c = crypto.createCipheriv('aes-256-gcm', key, FIXED_IV);",
+      "expected": [
+        {
+          "rule": "static-iv",
+          "line": 2
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "static-iv",
+          "line": 2,
+          "col": 18
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "static-iv",
+          "line": 2
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P11",
+      "group": "positive",
+      "why": "CBC 无认证标签",
+      "code": "const c = crypto.createCipheriv('aes-256-cbc', key, iv);",
+      "expected": [
+        {
+          "rule": "no-authentication",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "no-authentication",
+          "line": 1,
+          "col": 18
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "no-authentication",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P12",
+      "group": "positive",
+      "why": "令牌由 Math.random 生成",
+      "code": "const token = Math.random().toString(36).slice(2);",
+      "expected": [
+        {
+          "rule": "random-for-secret",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "random-for-secret",
+          "line": 1,
+          "col": 20
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "random-for-secret",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P13",
+      "group": "positive",
+      "why": "密钥类数据由 Math.random 生成",
+      "code": "const sessionSecret = Math.random();",
+      "expected": [
+        {
+          "rule": "random-for-secret",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "random-for-secret",
+          "line": 1,
+          "col": 28
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "random-for-secret",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P14",
+      "group": "positive",
+      "why": "可预测的随机标识写法",
+      "code": "const id = Math.random().toString(36);",
+      "expected": [
+        {
+          "rule": "math-random-token",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "math-random-token",
+          "line": 1,
+          "col": 26
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "math-random-token",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P15",
+      "group": "positive",
+      "why": "硬编码密钥，且带真实密钥前缀（只有一处问题）",
+      "code": "const apiKey = 'sk-live-9f3a2b7c4d5e6f708192a3b4';",
+      "expected": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1,
+          "col": 7
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P16",
+      "group": "positive",
+      "why": "硬编码签名密钥",
+      "code": "const JWT_SECRET = 'super-secret-value-2026';",
+      "expected": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1,
+          "col": 7
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P17",
+      "group": "positive",
+      "why": "带 AWS 访问密钥前缀的硬编码凭据",
+      "code": "const AWS_KEY = 'AKIAIOSFODNN7EXAMPLE';",
+      "expected": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1,
+          "col": 17
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P18",
+      "group": "positive",
+      "why": "PBKDF2 迭代次数过低",
+      "code": "const dk = crypto.pbkdf2Sync(pw, salt, 1000, 32, 'sha256');",
+      "expected": [
+        {
+          "rule": "weak-pbkdf2",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "weak-pbkdf2",
+          "line": 1,
+          "col": 19
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "weak-pbkdf2",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P19",
+      "group": "positive",
+      "why": "PBKDF2 摘要算法过弱",
+      "code": "const dk = crypto.pbkdf2Sync(pw, salt, 200000, 32, 'sha1');",
+      "expected": [
+        {
+          "rule": "weak-pbkdf2",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "weak-pbkdf2",
+          "line": 1,
+          "col": 19
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "weak-pbkdf2",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P20",
+      "group": "positive",
+      "why": "PBKDF2 盐为字面量",
+      "code": "const dk = crypto.pbkdf2Sync(pw, 'fixed-salt', 200000, 32, 'sha256');",
+      "expected": [
+        {
+          "rule": "hardcoded-salt",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "hardcoded-salt",
+          "line": 1,
+          "col": 19
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "hardcoded-salt",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P21",
+      "group": "positive",
+      "why": "JWT alg=none",
+      "code": "const opts = { alg: 'none' };",
+      "expected": [
+        {
+          "rule": "jwt-none-alg",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "jwt-none-alg",
+          "line": 1,
+          "col": 16
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "jwt-none-alg",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P22",
+      "group": "positive",
+      "why": "算法白名单包含 none",
+      "code": "const ok = jwt.verify(token, key, { algorithms: ['none'] });",
+      "expected": [
+        {
+          "rule": "jwt-none-alg",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "jwt-none-alg",
+          "line": 1,
+          "col": 37
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "jwt-none-alg",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P23",
+      "group": "positive",
+      "why": "公钥 + HMAC 验签，存在算法混淆",
+      "code": "const pem = '-----BEGIN PUBLIC KEY-----';\nconst ok = jwt.verify(token, pem, { algorithms: ['HS256'] });",
+      "expected": [
+        {
+          "rule": "jwt-alg-confusion",
+          "line": 2
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "jwt-alg-confusion",
+          "line": 2,
+          "col": 16
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "jwt-alg-confusion",
+          "line": 2
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P24",
+      "group": "positive",
+      "why": "3DES 过时，且无完整性保护",
+      "code": "const c = crypto.createCipheriv('des-ede3-cbc', key, iv);",
+      "expected": [
+        {
+          "rule": "legacy-cipher",
+          "line": 1
+        },
+        {
+          "rule": "no-authentication",
+          "line": 1
+        }
+      ],
+      "expectedCount": 2,
+      "actual": [
+        {
+          "rule": "no-authentication",
+          "line": 1,
+          "col": 18
+        },
+        {
+          "rule": "legacy-cipher",
+          "line": 1,
+          "col": 18
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "legacy-cipher",
+          "line": 1
+        },
+        {
+          "rule": "no-authentication",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P25",
+      "group": "positive",
+      "why": "口令直接比较",
+      "code": "if (password === inputPassword) {\n  return true;\n}",
+      "expected": [
+        {
+          "rule": "plaintext-credential-compare",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "plaintext-credential-compare",
+          "line": 1,
+          "col": 5
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "plaintext-credential-compare",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P26",
+      "group": "positive",
+      "why": "解密缺少 IV",
+      "code": "const d = crypto.createDecipheriv('aes-256-gcm', key);",
+      "expected": [
+        {
+          "rule": "missing-iv-decipher",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "missing-iv-decipher",
+          "line": 1,
+          "col": 18
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "missing-iv-decipher",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P27",
+      "group": "positive",
+      "why": "关闭证书校验",
+      "code": "const req = https.request({ rejectUnauthorized: false });",
+      "expected": [
+        {
+          "rule": "tls-skip-verify",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "tls-skip-verify",
+          "line": 1,
+          "col": 29
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "tls-skip-verify",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P28",
+      "group": "positive",
+      "why": "用环境变量关闭证书校验",
+      "code": "process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';",
+      "expected": [
+        {
+          "rule": "tls-skip-verify",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "tls-skip-verify",
+          "line": 1,
+          "col": 13
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "tls-skip-verify",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P29",
+      "group": "positive",
+      "why": "ECB + 固定 IV + 无认证，三条同时成立",
+      "code": "const c = crypto.createCipheriv('aes-128-ecb', key, '0000000000000000');",
+      "expected": [
+        {
+          "rule": "ecb-mode",
+          "line": 1
+        },
+        {
+          "rule": "static-iv",
+          "line": 1
+        },
+        {
+          "rule": "no-authentication",
+          "line": 1
+        }
+      ],
+      "expectedCount": 3,
+      "actual": [
+        {
+          "rule": "ecb-mode",
+          "line": 1,
+          "col": 18
+        },
+        {
+          "rule": "static-iv",
+          "line": 1,
+          "col": 18
+        },
+        {
+          "rule": "no-authentication",
+          "line": 1,
+          "col": 18
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "ecb-mode",
+          "line": 1
+        },
+        {
+          "rule": "static-iv",
+          "line": 1
+        },
+        {
+          "rule": "no-authentication",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P30",
+      "group": "positive",
+      "why": "同一规则两处调用，应各报一次",
+      "code": "const a = crypto.createHash('md5').update(x).digest('hex');\nconst b = crypto.createHash('sha1').update(y).digest('hex');",
+      "expected": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        },
+        {
+          "rule": "weak-hash",
+          "line": 2
+        }
+      ],
+      "expectedCount": 2,
+      "actual": [
+        {
+          "rule": "weak-hash",
+          "line": 1,
+          "col": 18
+        },
+        {
+          "rule": "weak-hash",
+          "line": 2,
+          "col": 18
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        },
+        {
+          "rule": "weak-hash",
+          "line": 2
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P31",
+      "group": "positive",
+      "why": "MD4 同时命中弱哈希与过时算法两条规则",
+      "code": "const h = crypto.createHash('md4').update(x).digest('hex');",
+      "expected": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        },
+        {
+          "rule": "legacy-cipher",
+          "line": 1
+        }
+      ],
+      "expectedCount": 2,
+      "actual": [
+        {
+          "rule": "weak-hash",
+          "line": 1,
+          "col": 18
+        },
+        {
+          "rule": "legacy-cipher",
+          "line": 1,
+          "col": 18
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        },
+        {
+          "rule": "legacy-cipher",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "P32",
+      "group": "positive",
+      "why": "nonce 由 Math.random 生成（与 math-random-token 规则重叠，按 random-for-secret 的触发条件归因）",
+      "code": "const nonce = Math.random().toString(36);",
+      "expected": [
+        {
+          "rule": "random-for-secret",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "random-for-secret",
+          "line": 1,
+          "col": 20
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "random-for-secret",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N01",
+      "group": "negative",
+      "why": "SHA-256 摘要",
+      "code": "const h = crypto.createHash('sha256').update(buf).digest('hex');",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N02",
+      "group": "negative",
+      "why": "随机 IV + AEAD",
+      "code": "const iv = crypto.randomBytes(12);\nconst c = crypto.createCipheriv('aes-256-gcm', key, iv);",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N03",
+      "group": "negative",
+      "why": "令牌用密码学随机数",
+      "code": "const token = crypto.randomBytes(32).toString('hex');",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N04",
+      "group": "negative",
+      "why": "密钥从环境变量读取",
+      "code": "const apiKey = process.env.API_KEY;",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N05",
+      "group": "negative",
+      "why": "口令用 scrypt",
+      "code": "const passwordHash = crypto.scryptSync(password, salt, 64).toString('hex');",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N06",
+      "group": "negative",
+      "why": "随机盐 + 足够迭代",
+      "code": "const dk = crypto.pbkdf2Sync(pw, crypto.randomBytes(16), 200000, 32, 'sha256');",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N07",
+      "group": "negative",
+      "why": "非对称算法白名单",
+      "code": "const ok = jwt.verify(token, pem, { algorithms: ['RS256'] });",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N08",
+      "group": "negative",
+      "why": "保持证书校验",
+      "code": "const req = https.request({ rejectUnauthorized: true });",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N09",
+      "group": "negative",
+      "why": "Math.random 用于与安全无关的抖动",
+      "code": "const jitter = Math.random() * 100;",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N10",
+      "group": "negative",
+      "why": "注释里的不安全写法不应报",
+      "code": "// 历史代码曾用 createHash('md5')，现已移除\nconst version = 2;",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N11",
+      "group": "negative",
+      "why": "文件摘要，非口令场景",
+      "code": "const digest = crypto.createHash('sha256').update(fileBytes).digest('hex');",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N12",
+      "group": "negative",
+      "why": "先哈希再定长比较",
+      "code": "const a = crypto.createHash('sha256').update(x).digest();\nconst b = crypto.createHash('sha256').update(y).digest();\nreturn crypto.timingSafeEqual(a, b);",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N13",
+      "group": "negative",
+      "why": "占位符不是真实密钥",
+      "code": "const apiKey = 'your-api-key-here';",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N14",
+      "group": "negative",
+      "why": "ChaCha20-Poly1305 属 AEAD",
+      "code": "const c = crypto.createCipheriv('chacha20-poly1305', key, iv);",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N15",
+      "group": "negative",
+      "why": "HMAC-SHA512",
+      "code": "const mac = crypto.createHmac('sha512', key).update(msg).digest('hex');",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N16",
+      "group": "negative",
+      "why": "randomUUID",
+      "code": "const id = crypto.randomUUID();",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N17",
+      "group": "negative",
+      "why": "块注释里的写法不应报",
+      "code": "/* createCipheriv('aes-128-ecb', key, iv) */\nconst x = 1;",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N18",
+      "group": "negative",
+      "why": "日志字符串提到 md5 不应报",
+      "code": "console.log('migrated from md5 to sha256');",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N19",
+      "group": "negative",
+      "why": "base64 编码不是随机数问题（虽然令牌本身可预测，但不属于本工具规则范围）",
+      "code": "const token = Buffer.from(userId).toString('base64');",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N20",
+      "group": "negative",
+      "why": "进度条随机",
+      "code": "const progress = Math.random() * 100;",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "N21",
+      "group": "negative",
+      "why": "比较的是计数而非凭据，名称里含 token 属误报风险",
+      "code": "if (tokenCount === maxTokens) {\n  return false;\n}",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [
+        {
+          "rule": "plaintext-credential-compare",
+          "line": 1,
+          "col": 5
+        }
+      ],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": [
+        {
+          "rule": "plaintext-credential-compare",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "N22",
+      "group": "negative",
+      "why": "URL 里的 token 字样不是密钥",
+      "code": "const tokenEndpoint = 'https://api.internal/auth/token';",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1,
+          "col": 7
+        }
+      ],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "N23",
+      "group": "negative",
+      "why": "提示文案不是口令",
+      "code": "const passwordHint = '请输入至少 8 位字符';",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1,
+          "col": 7
+        }
+      ],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "N24",
+      "group": "negative",
+      "why": "动画关键帧与密钥无关",
+      "code": "const keyframe = Math.random();",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [
+        {
+          "rule": "random-for-secret",
+          "line": 1,
+          "col": 23
+        }
+      ],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": [
+        {
+          "rule": "random-for-secret",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "N25",
+      "group": "negative",
+      "why": "AEAD 且取认证标签",
+      "code": "const c = crypto.createCipheriv('aes-256-gcm', key, iv);\nconst tag = c.getAuthTag();",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "B01",
+      "group": "blind",
+      "why": "解构重命名后调用名不再是 createHash",
+      "code": "const { createHash: h } = require('node:crypto');\nconst digest = h('md5').update(x).digest('hex');",
+      "expected": [
+        {
+          "rule": "weak-hash",
+          "line": 2
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [
+        {
+          "rule": "weak-hash",
+          "line": 2
+        }
+      ],
+      "fp": []
+    },
+    {
+      "id": "B02",
+      "group": "blind",
+      "why": "函数引用赋值后调用",
+      "code": "const crypto = require('node:crypto');\nconst hashFn = crypto.createHash;\nconst digest = hashFn('md5').update(x).digest('hex');",
+      "expected": [
+        {
+          "rule": "weak-hash",
+          "line": 3
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [
+        {
+          "rule": "weak-hash",
+          "line": 3
+        }
+      ],
+      "fp": []
+    },
+    {
+      "id": "B03",
+      "group": "blind",
+      "why": "密钥由数组拼接，单个字面量不含前缀",
+      "code": "const apiKey = ['sk-live', '9f3a2b7c4d5e6f70'].join('');",
+      "expected": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "fp": []
+    },
+    {
+      "id": "B04",
+      "group": "blind",
+      "why": "变量名 key 不在密钥名单内",
+      "code": "const key = 'my-app-encryption-key';",
+      "expected": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "fp": []
+    },
+    {
+      "id": "B05",
+      "group": "blind",
+      "why": "口令哈希写在对象字面量属性里，取不到赋值变量名",
+      "code": "const userRecord = {\n  name: name,\n  passwordHash: crypto.createHash('sha256').update(pw).digest('hex')\n};",
+      "expected": [
+        {
+          "rule": "password-hash-kdf",
+          "line": 3
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [
+        {
+          "rule": "password-hash-kdf",
+          "line": 3
+        }
+      ],
+      "fp": []
+    },
+    {
+      "id": "B06",
+      "group": "blind",
+      "why": "固定 IV 由 Buffer.from 构造",
+      "code": "const iv = Buffer.from('0000000000000000');\nconst c = crypto.createCipheriv('aes-256-gcm', key, iv);",
+      "expected": [
+        {
+          "rule": "static-iv",
+          "line": 2
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [
+        {
+          "rule": "static-iv",
+          "line": 2
+        }
+      ],
+      "fp": []
+    },
+    {
+      "id": "B07",
+      "group": "blind",
+      "why": "全零 IV 由 Buffer.alloc 构造",
+      "code": "const iv = Buffer.alloc(16);\nconst c = crypto.createCipheriv('aes-256-gcm', key, iv);",
+      "expected": [
+        {
+          "rule": "static-iv",
+          "line": 2
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [
+        {
+          "rule": "static-iv",
+          "line": 2
+        }
+      ],
+      "fp": []
+    },
+    {
+      "id": "B08",
+      "group": "blind",
+      "why": "白名单里的 none 来自变量",
+      "code": "const a = 'none';\nconst ok = jwt.verify(token, key, { algorithms: [a] });",
+      "expected": [
+        {
+          "rule": "jwt-none-alg",
+          "line": 2
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [
+        {
+          "rule": "jwt-none-alg",
+          "line": 2
+        }
+      ],
+      "fp": []
+    },
+    {
+      "id": "B09",
+      "group": "blind",
+      "why": "rejectUnauthorized 的值来自变量",
+      "code": "const verify = false;\nconst req = https.request({ rejectUnauthorized: verify });",
+      "expected": [
+        {
+          "rule": "tls-skip-verify",
+          "line": 2
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [
+        {
+          "rule": "tls-skip-verify",
+          "line": 2
+        }
+      ],
+      "fp": []
+    },
+    {
+      "id": "B10",
+      "group": "blind",
+      "why": "迭代次数来自变量",
+      "code": "const iterations = 1000;\nconst dk = crypto.pbkdf2Sync(pw, salt, iterations, 32, 'sha256');",
+      "expected": [
+        {
+          "rule": "weak-pbkdf2",
+          "line": 2
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [
+        {
+          "rule": "weak-pbkdf2",
+          "line": 2
+        }
+      ],
+      "fp": []
+    },
+    {
+      "id": "B11",
+      "group": "blind",
+      "why": "盐来自变量：hardcoded-salt 漏报，但同文件常量会被 hardcoded-secret 捕获",
+      "code": "const salt = 'fixed-salt';\nconst dk = crypto.pbkdf2Sync(pw, salt, 200000, 32, 'sha256');",
+      "expected": [
+        {
+          "rule": "hardcoded-salt",
+          "line": 2
+        },
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "expectedCount": 2,
+      "actual": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1,
+          "col": 7
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [
+        {
+          "rule": "hardcoded-salt",
+          "line": 2
+        }
+      ],
+      "fp": []
+    },
+    {
+      "id": "B12",
+      "group": "blind",
+      "why": "对象属性里的硬编码密钥，无前缀且无赋值模式",
+      "code": "const config = { apiKey: 'abcdef1234567890abcdef' };",
+      "expected": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "fp": []
+    },
+    {
+      "id": "U01",
+      "group": "undecidable",
+      "why": "算法名来自运行期，无法静态判定",
+      "code": "const alg = pickAlgorithm();\nconst c = crypto.createCipheriv(alg, key, iv);",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "U02",
+      "group": "undecidable",
+      "why": "IV 是否固定取决于运行期",
+      "code": "const iv = loadIv();\nconst c = crypto.createCipheriv('aes-256-gcm', key, iv);",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "U03",
+      "group": "undecidable",
+      "why": "摘要算法来自配置",
+      "code": "const h = crypto.createHash(settings.hashAlgo).update(x).digest('hex');",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "D01",
+      "group": "disputed",
+      "why": "硬编码盐确为弱点，但级别应为 medium 而非 critical，且与 hardcoded-salt 职责重叠",
+      "code": "const SALT = 'abcdef123456';",
+      "expected": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1,
+          "col": 7
+        }
+      ],
+      "tpStrict": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "tpLoose": [],
+      "fn": [],
+      "fp": []
+    },
+    {
+      "id": "D02",
+      "group": "disputed",
+      "why": "CTR + HMAC 的 encrypt-then-MAC 是合法构造，no-authentication 报出属规则过宽",
+      "code": "const c = crypto.createCipheriv('aes-256-ctr', key, iv);\nconst mac = crypto.createHmac('sha256', macKey).update(iv).digest();",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [
+        {
+          "rule": "no-authentication",
+          "line": 1,
+          "col": 18
+        }
+      ],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": [
+        {
+          "rule": "no-authentication",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "group": "disputed",
+      "why": "SHA-1 用于内容寻址而非安全用途，可接受但有碰撞风险",
+      "code": "const blobId = crypto.createHash('sha1').update(content).digest('hex');",
+      "expected": [],
+      "expectedCount": 0,
+      "actual": [
+        {
+          "rule": "weak-hash",
+          "line": 1,
+          "col": 23
+        }
+      ],
+      "tpStrict": [],
+      "tpLoose": [],
+      "fn": [],
+      "fp": [
+        {
+          "rule": "weak-hash",
+          "line": 1
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "id": "U01",
+      "group": "undecidable",
+      "why": "算法名来自运行期，无法静态判定",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "id": "U02",
+      "group": "undecidable",
+      "why": "IV 是否固定取决于运行期",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "id": "U03",
+      "group": "undecidable",
+      "why": "摘要算法来自配置",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "id": "D01",
+      "group": "disputed",
+      "why": "硬编码盐确为弱点，但级别应为 medium 而非 critical，且与 hardcoded-salt 职责重叠",
+      "expected": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1
+        }
+      ],
+      "actual": [
+        {
+          "rule": "hardcoded-secret",
+          "line": 1,
+          "col": 7
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "group": "disputed",
+      "why": "CTR + HMAC 的 encrypt-then-MAC 是合法构造，no-authentication 报出属规则过宽",
+      "expected": [],
+      "actual": [
+        {
+          "rule": "no-authentication",
+          "line": 1,
+          "col": 18
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "group": "disputed",
+      "why": "SHA-1 用于内容寻址而非安全用途，可接受但有碰撞风险",
+      "expected": [],
+      "actual": [
+        {
+          "rule": "weak-hash",
+          "line": 1,
+          "col": 23
+        }
+      ]
+    }
+  ]
+}

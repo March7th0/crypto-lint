@@ -4,7 +4,7 @@
 import { scanPaths } from './scanner.js';
 import { SEVERITY_ORDER, SEVERITY_NAMES } from './rules.js';
 
-const VERSION = '0.1.0';
+const VERSION = '0.2.0';
 
 function parseArgs(argv) {
   const opts = { paths: [], json: false, minLevel: 'medium', rule: null, exitCode: true, help: false };

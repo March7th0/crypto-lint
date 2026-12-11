@@ -325,15 +325,17 @@ export const RULES = [
     scan: function (ctx) {
       eachCall(ctx, ['toString'], function (idx, args) {
         if (!isMemberCall(ctx.tokens, idx)) return;
-        let randomCall = false;
+        let randomIdx = -1;
         for (let k = idx - 2; k >= Math.max(0, idx - 6); k--) {
           const t = ctx.tokens[k];
-          if (t.type === 'ident' && t.value === 'random' && ctx.tokens[k + 1] && ctx.tokens[k + 1].value === '(') { randomCall = true; break; }
+          if (t.type === 'ident' && t.value === 'random' && ctx.tokens[k + 1] && ctx.tokens[k + 1].value === '(') { randomIdx = k; break; }
         }
-        if (!randomCall) return;
+        if (randomIdx < 0) return;
         const radix = literalOf(args[0]);
         if (!radix || radix.kind !== 'num' || radix.value !== 36) return;
-        const name = assignedName(ctx.tokens, idx) || '';
+        // 与 random-for-secret 去重：赋值变量名取自 Math.random() 那一侧，
+        // 变量名已表明是密钥/令牌时由 random-for-secret 报告，本规则不再重复报
+        const name = assignedName(ctx.tokens, randomIdx) || '';
         if (/(token|secret|key|iv|nonce|salt|otp|pass|sign)/i.test(name)) return;
         ctx.report(ctx.rule, ctx.tokens[idx], 'Math.random().toString(36) 常用于生成可预测的令牌/ID');
       });
@@ -348,6 +350,7 @@ export const RULES = [
     scan: function (ctx) {
       const tokens = ctx.tokens;
       const storageKeys = {};
+      const reportedStrs = new Set();
       eachCall(ctx, ['getItem', 'setItem', 'removeItem'], function (idx, args) {
         const owner = ctx.tokens[idx - 2];
         if (!owner || owner.type !== 'ident' || owner.value.toLowerCase() !== 'localstorage') return;
@@ -365,8 +368,10 @@ export const RULES = [
         if (value.length < 6) continue;
         if (PLACEHOLDER_RE.test(value)) continue;
         ctx.report(ctx.rule, tokens[i], '疑似硬编码密钥/凭据：' + name);
+        reportedStrs.add(tokens[i + 2]);
       }
       eachStr(ctx, function (tok) {
+        if (reportedStrs.has(tok)) return;
         if (KEY_PREFIX_RE.test(tok.value)) {
           ctx.report(ctx.rule, tok, '字符串包含疑似真实密钥前缀（' + tok.value.slice(0, 6) + '...）');
         }
