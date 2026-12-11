@@ -1,0 +1,9 @@
+node_modules/
+.dogfood/
+
+# local-only drafts, not part of the published project
+docs/mim-application-email.md
+
+coverage/
+*.log
+.DS_Store
