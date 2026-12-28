@@ -1,7 +1,8 @@
 {
   "name": "crypto-lint",
   "version": "0.2.0",
-  "description": "零依赖的 JavaScript/TypeScript 密码学误用静态检查器：扫描 ECB 模式、硬编码密钥、弱哈希、JWT alg=none 等常见不安全用法。",
+  "description": "零依赖、词法级的 JavaScript/TypeScript 密码学误用静态自查器（16 条规则 + 75 例标注评测集）：检测 ECB、静态 IV、弱哈希、硬编码密钥、JWT alg=none、关闭 TLS 校验等常见不安全用法。",
+  "homepage": "https://github.com/March7th0/crypto-lint#readme",
   "type": "module",
   "bin": {
     "crypto-lint": "./src/cli.js"
@@ -21,8 +22,10 @@
   "keywords": [
     "security",
     "static-analysis",
-    "crypto",
-    "lint",
+    "cryptography",
+    "javascript",
+    "typescript",
+    "linter",
     "jwt",
     "secrets"
   ],
